@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">PlayCanvas</string>
+    <string name="studio_tagline">Play Console Asset Studio</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_icons">Icon Lab</string>
+    <string name="nav_batch">Batch</string>
+    <string name="pick_photo">Pick Photo</string>
+    <string name="pick_multiple_photos">Pick Multiple Photos</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+    <string name="export_zip">Export ZIP Pack</string>
+    <string name="share_asset">Share</string>
+    <string name="ai_cutout">AI Subject Cutout</string>
+    <string name="color_key_cutout">Color-Key Cutout</string>
+    <string name="magic_wand">Magic Wand</string>
+    <string name="eraser_brush">Eraser Brush</string>
+    <string name="restore_brush">Restore Brush</string>
+    <string name="safe_zone_guide">Safe Zone</string>
+    <string name="compare_original">Hold to Compare</string>
+</resources>

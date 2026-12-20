@@ -1,0 +1,6 @@
+{
+  "name": "PlayCanvas",
+  "description": "Photo editor, Google Play Console asset cropper, adaptive icon maker, background remover, and batch exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
